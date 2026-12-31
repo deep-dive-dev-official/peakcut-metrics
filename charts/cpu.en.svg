@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" width="760" height="270" role="img" aria-label="Processor load by number of streams" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="14">
+<rect width="760" height="270" rx="8" fill="#ffffff"/>
+<text x="20" y="32" font-size="18" font-weight="600" fill="#191919">Processor load by number of streams</text>
+<text x="20" y="54" font-size="13" fill="#666666">Average, % of all 12 threads of an i5-1235U. Number on the right: whole laptop</text>
+<rect x="20" y="70" width="11" height="11" rx="2" fill="#257de0"/><text x="37" y="80" font-size="13" fill="#666666">PeakCut</text>
+<rect x="116" y="70" width="11" height="11" rx="2" fill="#c2c2c2"/><text x="133" y="80" font-size="13" fill="#666666">everything else</text>
+<text x="20" y="116" fill="#191919">No streams</text>
+<rect x="150.0" y="100" width="1.0" height="22" rx="2" fill="#257de0"/>
+<rect x="152.1" y="100" width="73.9" height="22" rx="2" fill="#c2c2c2"/>
+<text x="234.0" y="116" fill="#191919">7.5%</text>
+<text x="20" y="152" fill="#191919">1 stream</text>
+<rect x="150.0" y="136" width="115.5" height="22" rx="2" fill="#257de0"/>
+<rect x="267.5" y="136" width="70.8" height="22" rx="2" fill="#c2c2c2"/>
+<text x="346.3" y="152" fill="#191919">18.3%</text>
+<text x="20" y="188" fill="#191919">2 streams</text>
+<rect x="150.0" y="172" width="227.8" height="22" rx="2" fill="#257de0"/>
+<rect x="379.8" y="172" width="55.2" height="22" rx="2" fill="#c2c2c2"/>
+<text x="443.0" y="188" fill="#191919">27.6%</text>
+<text x="20" y="224" fill="#191919">3 streams*</text>
+<rect x="150.0" y="208" width="372.4" height="22" rx="2" fill="#257de0"/>
+<rect x="524.4" y="208" width="79.1" height="22" rx="2" fill="#c2c2c2"/>
+<text x="611.5" y="224" fill="#191919">43.8%</text>
+<text x="20" y="254" font-size="12" fill="#666666">* under 5 hours of data, rough</text>
+</svg>

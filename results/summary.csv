@@ -1,0 +1,16 @@
+what,value,unit
+measured,388.5,hours
+live speech heard,202.3,hours
+uploaded video speech,8.0,hours
+live speech recognition speed,16.4,times real time
+uploaded speech recognition speed,6.7,times real time
+clip renders,135,renders
+average render,12.9,seconds
+average clip,30.5,seconds
+PeakCut memory peak,7.6,GB
+AI calls,8659,calls
+AI tokens read,29.8,million
+share of tokens read by the live words check,89,%
+Gemini at list price,4.58,USD
+Gemini per hour of live speech,0.032,USD
+recording counter on but no speech heard,66.9,hours

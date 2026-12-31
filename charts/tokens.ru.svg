@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 150" width="760" height="150" role="img" aria-label="Сколько токенов читает одна проверка стрима" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="14">
+<rect width="760" height="150" rx="8" fill="#ffffff"/>
+<text x="20" y="32" font-size="18" font-weight="600" fill="#191919">Сколько токенов читает одна проверка стрима</text>
+<text x="20" y="54" font-size="13" fill="#666666">Среднее на один вопрос «есть ли тут момент?» о последних минутах речи</text>
+<text x="20" y="90" fill="#191919">Gemini</text>
+<rect x="150.0" y="74" width="104.9" height="22" rx="2" fill="#257de0"/>
+<text x="262.9" y="90" fill="#191919">1644</text>
+<text x="20" y="126" fill="#191919">Codex</text>
+<rect x="150.0" y="110" width="481.4" height="22" rx="2" fill="#f47230"/>
+<text x="639.4" y="126" fill="#191919">7437</text>
+</svg>

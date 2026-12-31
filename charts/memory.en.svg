@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 244" width="760" height="244" role="img" aria-label="PeakCut memory by number of streams" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="14">
+<rect width="760" height="244" rx="8" fill="#ffffff"/>
+<text x="20" y="32" font-size="18" font-weight="600" fill="#191919">PeakCut memory by number of streams</text>
+<text x="20" y="54" font-size="13" fill="#666666">Average, only while the laptop was not swapping. The laptop has 16 GB</text>
+<text x="20" y="90" fill="#191919">No streams</text>
+<rect x="150.0" y="74" width="128.0" height="22" rx="2" fill="#257de0"/>
+<text x="286.0" y="90" fill="#191919">1.2 GB</text>
+<text x="20" y="126" fill="#191919">1 stream</text>
+<rect x="150.0" y="110" width="202.9" height="22" rx="2" fill="#257de0"/>
+<text x="360.9" y="126" fill="#191919">2.0 GB</text>
+<text x="20" y="162" fill="#191919">2 streams</text>
+<rect x="150.0" y="146" width="215.4" height="22" rx="2" fill="#257de0"/>
+<text x="373.4" y="162" fill="#191919">2.1 GB</text>
+<text x="20" y="198" fill="#191919">3 streams*</text>
+<rect x="150.0" y="182" width="426.5" height="22" rx="2" fill="#257de0"/>
+<text x="584.5" y="198" fill="#191919">4.1 GB</text>
+<text x="20" y="228" font-size="12" fill="#666666">* under 5 hours of data, rough</text>
+</svg>

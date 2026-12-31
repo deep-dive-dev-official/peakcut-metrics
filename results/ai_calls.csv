@@ -1,0 +1,15 @@
+model,purpose,calls,tokens_read,of_them_cached,tokens_written,tokens_read_per_call,seconds_per_call
+gemini-3.5-flash-lite,Live: words judge,5601,9209420,0,423598,1644,1.58
+gemini-3.5-flash-lite,Live: reaction judge,230,218856,0,10990,952,1.22
+gemini-3.5-flash-lite,Clip: proofreading the captions,104,151727,0,34082,1459,1.78
+gemini-3.5-flash-lite,Clip: listening for captions,103,305813,1618,98468,2969,4.36
+gemini-3.5-flash-lite,Best of the day: comparing clips,32,541130,14688,8464,16910,6.13
+gemini-3.5-flash-lite,Video: finding clips,7,35685,0,2932,5098,3.24
+gemini-3.5-flash-lite,Finding the streamer's cam,2,2668,0,20,1334,2.44
+gemini-3.5-flash-lite,Caption wording fix,1,742,0,354,742,7.8
+gpt-6-luna,Live: words judge,2342,17416883,1513513,91058,7437,5.39
+gpt-6-luna,Live: reaction judge,116,754182,14551,3689,6502,5.23
+gpt-6-luna,Clip: where it starts,53,658369,3200,9883,12422,9.86
+gpt-6-luna,Clip: proofreading the captions,24,163461,0,7302,6811,9.8
+gpt-6-luna,Best of the day: comparing clips,20,166019,6400,2955,8301,8.01
+gpt-6.3-astra,Clip: listening for captions,24,183025,45568,26724,7626,32.33
